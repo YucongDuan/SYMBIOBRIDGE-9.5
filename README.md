@@ -1,5 +1,7 @@
 # DIKWP-SYMBIOBRIDGE 9.5 - 先读 / Read First
 
+Created by Yucong Duan (段玉聪).
+
 ## 中文
 
 本交付包提供一个生物生命、数字生命与机器之间的前概念语义-信号通信平台。
